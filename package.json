@@ -1,0 +1,27 @@
+{
+  "name": "nextjs-launch-readiness-checklist",
+  "version": "1.0.0",
+  "description": "Zero-dependency Next.js App Router pre-launch checker for HTTP security headers, SSR raw HTML words, canonical URLs, Open Graph cards (<300 KB), and AI crawler robots.txt rules.",
+  "type": "module",
+  "bin": {
+    "nextjs-launch-check": "./bin/check.mjs"
+  },
+  "scripts": {
+    "check": "node bin/check.mjs"
+  },
+  "keywords": [
+    "nextjs",
+    "launch-checklist",
+    "security-headers",
+    "seo",
+    "open-graph",
+    "pre-launch"
+  ],
+  "author": "Vladislav Zhirnov <me@vladz.ai>",
+  "license": "MIT",
+  "homepage": "https://www.vladz.ai/check/nextjs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cygaco/nextjs-launch-readiness-checklist.git"
+  }
+}
