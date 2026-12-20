@@ -2,7 +2,7 @@
 
 A practical, zero-dependency pre-launch checker and checklist for **Next.js App Router** apps before you go live. Covers the exact gaps measured across 105 real indie app launches across **Privacy, Security, Search, Marketing, and Customer readiness**.
 
-Run the full free 30-second hosted scan (including standard phone layout, SSL, broken links, and structured data) at **[https://www.vladz.ai/check/nextjs](https://www.vladz.ai/check/nextjs)**.
+Run the full free 30-second hosted scan (including standard phone layout, SSL, broken links, and structured data) at **[https://www.vladz.ai/check/nextjs-ad-ready](https://www.vladz.ai/check/nextjs-ad-ready)** or test headers directly at **[https://www.vladz.ai/tools/security-headers-checker](https://www.vladz.ai/tools/security-headers-checker)**.
 
 ## Quick Start (Node 20+, Zero Dependencies)
 
@@ -51,8 +51,9 @@ const securityHeaders = [
 
 ## Companion Resources & Empirical Data
 
-- **Hosted 30-Second Next.js Check:** [https://www.vladz.ai/check/nextjs](https://www.vladz.ai/check/nextjs)
-- **Empirical Study #3 (105 Indie App Launch Scans):** [https://www.vladz.ai/studies/105-indie-app-launch-readiness-benchmark](https://www.vladz.ai/studies/105-indie-app-launch-readiness-benchmark)
+- **Hosted 30-Second Next.js Check:** [https://www.vladz.ai/check/nextjs-ad-ready](https://www.vladz.ai/check/nextjs-ad-ready)
+- **Free Security Headers Checker:** [https://www.vladz.ai/tools/security-headers-checker](https://www.vladz.ai/tools/security-headers-checker)
+- **Empirical Study #3 (105 Indie App Launch Scans):** [https://www.vladz.ai/studies/nextjs-ssr-vs-lovable-bolt-vite-spa-launch-benchmarks](https://www.vladz.ai/studies/nextjs-ssr-vs-lovable-bolt-vite-spa-launch-benchmarks)
 - **Stripe Test-to-Live Launch Checks:** [https://www.vladz.ai/guides/stripe-payment-launch-checks](https://www.vladz.ai/guides/stripe-payment-launch-checks)
 - **Independent AI Coding Benchmarks:** [https://founderbench.ai](https://founderbench.ai)
 

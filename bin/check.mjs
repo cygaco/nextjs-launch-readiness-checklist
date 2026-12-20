@@ -39,7 +39,7 @@ function stripToVisibleText(html) {
 async function run() {
   const res = await fetch(targetUrl.href, {
     redirect: "follow",
-    headers: { "user-agent": "Mozilla/5.0 (compatible; NextjsLaunchCheck/1.0; +https://www.vladz.ai/check/nextjs)" },
+    headers: { "user-agent": "Mozilla/5.0 (compatible; NextjsLaunchCheck/1.0; +https://www.vladz.ai/tools/security-headers-checker)" },
   });
   const html = await res.text();
   const checks = [];
@@ -133,7 +133,7 @@ async function run() {
     console.log(`[${c.status.padEnd(4)}] [${c.area.padEnd(9)}] ${c.name}: ${c.detail}`);
   }
   console.log("\nWant the full 5-area check (including standard phone render, SSL, CSP & Customer readiness)?");
-  console.log("Run a free 30-second live check at https://www.vladz.ai/check/nextjs\n");
+  console.log("Run a free 30-second live check at https://www.vladz.ai/check/nextjs-ad-ready\n");
 }
 
 run().catch((err) => {
