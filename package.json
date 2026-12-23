@@ -7,15 +7,18 @@
     "nextjs-launch-check": "./bin/check.mjs"
   },
   "scripts": {
-    "check": "node bin/check.mjs"
+    "check": "node bin/check.mjs",
+    "test": "node bin/check.mjs --self-test"
   },
   "keywords": [
     "nextjs",
+    "app-router",
     "launch-checklist",
     "security-headers",
     "seo",
     "open-graph",
-    "pre-launch"
+    "pre-launch",
+    "cli"
   ],
   "author": "Vladislav Zhirnov <me@vladz.ai>",
   "license": "MIT",

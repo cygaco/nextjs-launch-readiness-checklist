@@ -1,0 +1,25 @@
+# Copy this file to .github/workflows/nextjs-launch-check.yml in your own Next.js repository.
+name: Next.js Launch Readiness Check
+
+on:
+  workflow_dispatch:
+    inputs:
+      site_url:
+        description: "Production or preview URL to audit"
+        required: true
+        default: "https://your-nextjs-site.com"
+
+jobs:
+  launch-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set up Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Fetch zero-dependency checker
+        run: git clone --depth 1 https://github.com/cygaco/nextjs-launch-readiness-checklist.git /tmp/nextjs-launch-check
+
+      - name: Run strict pre-launch audit
+        run: node /tmp/nextjs-launch-check/bin/check.mjs "${{ inputs.site_url }}" --strict
